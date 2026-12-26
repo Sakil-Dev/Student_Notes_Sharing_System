@@ -65,7 +65,8 @@ The database contains the following primary tables:
 ### 1. Clone the Repository
 
 ```bash
-(https://github.com/Sakil-Dev/Student_Notes_Sharing_System.git)
+https://github.com/Sakil-Dev/Student_Notes_Sharing_System.git
+```
 
 ### 2. Move the Project
 
