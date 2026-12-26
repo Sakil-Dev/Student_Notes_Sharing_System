@@ -139,6 +139,9 @@ Key interface elements include:
 ---
 
 ## 📸demo Video full
+```Video
+https://github.com/user-attachments/assets/3a022f70-dd08-44dd-ac39-35202876d672 
+```
 ## 📄 License
 
 This project is distributed under the **MIT License**. See the `LICENSE` file for more information.
