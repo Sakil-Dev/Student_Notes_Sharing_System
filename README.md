@@ -65,8 +65,7 @@ The database contains the following primary tables:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+(https://github.com/Sakil-Dev/Student_Notes_Sharing_System.git)
 
 ### 2. Move the Project
 
@@ -138,30 +137,7 @@ Key interface elements include:
 
 ---
 
-## 📸 Screenshots
-
-Add your actual project screenshots here.
-
-Example:
-
-```markdown
-![Login Page](screenshots/login-page.png)
-
-![Registration Page](screenshots/registration.png)
-
-![Student Dashboard](screenshots/dashboard.png)
-
-![Browse Notes](screenshots/browse-notes.png)
-
-![Upload Notes](screenshots/upload-notes.png)
-
-![Admin Panel](screenshots/admin-panel.png)
-
-![Profile Page](screenshots/profile.png)
-```
-
----
-
+## 📸demo Video full
 ## 📄 License
 
 This project is distributed under the **MIT License**. See the `LICENSE` file for more information.
