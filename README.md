@@ -140,7 +140,7 @@ Key interface elements include:
 
 ##Demo Video
 
-[demo video](https://github.com/user-attachments/assets/1cf25875-ebda-49fc-9c35-2db9077f2bd7)
+[demo video](https://github.com/user-attachments/assets/ec08ebf2-0b66-4015-8296-f33590964701)
 
 ---
 
