@@ -138,7 +138,7 @@ Key interface elements include:
 
 ---
 
-## 📸demo Video full
+## 📸Demo Video
 ```Video
 https://github.com/user-attachments/assets/3a022f70-dd08-44dd-ac39-35202876d672 
 ```
